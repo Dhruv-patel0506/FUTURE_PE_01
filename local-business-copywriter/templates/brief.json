@@ -1,0 +1,32 @@
+{
+  "business_name": "[Business name]",
+  "business_type": "[e.g. unisex hair salon]",
+  "city": "[City]",
+  "locality": "[Neighbourhood]",
+  "tone_profile": "friendly",
+  "target_customers": "[Who they are, ages, where they live or work, what they want]",
+  "core_promise": "[One sentence: the outcome the customer gets]",
+  "differentiators": [
+    "[A verified practice a competitor could not say word for word]"
+  ],
+  "verified_proof": [],
+  "services": [
+    {
+      "name": "[Service name]",
+      "duration": "[Duration]",
+      "price": "[Starting price]",
+      "includes": ["[Standard step 1]", "[Standard step 2]", "[Standard step 3]"],
+      "suits": "[Who it is best for]"
+    }
+  ],
+  "contact": {
+    "phone": "[Phone number]",
+    "whatsapp": "[WhatsApp number]",
+    "address": "[Street name], [Locality], [City] [Pin code]",
+    "booking_link": "[Booking link]",
+    "hours": "[Opening hours]",
+    "walk_ins": "[Walk-ins welcome or booking only]"
+  },
+  "urgency_facts": [],
+  "avoid_claims": ["best in [city]", "lowest prices", "guaranteed results"]
+}
