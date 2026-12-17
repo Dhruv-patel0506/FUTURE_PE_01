@@ -13,24 +13,29 @@ Copy and design are separate on purpose. The copy structure, limits and rules ar
 
 ## How to use it
 
+Fastest way: open `quick-start/paste-this.txt`. It holds Prompt 1 with a blank input sheet at the bottom. Replace the five lines marked REPLACE THIS (store name, business type, main action, location, offer), add any other facts you know, leave `?` for the rest, and paste the whole file into any chat AI.
+
+Step by step:
 1. Fill in the input sheet for the business. Write `?` for anything you do not know. Never guess.
 2. Paste Prompt 1, then the filled sheet, into any chat AI (ChatGPT, Claude, Gemini and others). Read the "Verify before publishing" list, and get the owner to confirm it.
-3. Paste Prompt 2 into the website builder (Lovable, Framer, Bolt, v0 or similar). Fill in the business facts. Paste the full output of Prompt 1 where it says so.
+3. Optional: paste Prompt 2 into a website builder (Lovable, Framer, Bolt, v0 or similar), fill in the business facts, and paste the full output of Prompt 1 where it says so.
 4. Check the built site against the copy before you publish.
+
+Want something similar to a sample? Copy one from `input-sheets/` (see the README) and replace its values with yours.
 
 ## Prompt 1: copy prompt
 
 Bare text: `prompts/1-copy-prompt.txt`.
 
 ````text
-You are a senior conversion copywriter for local businesses. Write the complete, publish-ready website copy for the business described in the INPUT SHEET at the end. The copy meets four objectives: (1) homepage copy with a strong value proposition, (2) services or products content that fits the business type, (3) persuasive CTA sections, (4) a tone adapted to this business. Do not design the website. Do not describe layouts, colours or images.
+You are a website copy generator built for conversion, replacing the manual copywriting step for local businesses. Produce the complete, publish-ready website copy for the business described in the INPUT SHEET at the end. The copy meets four objectives: (1) homepage copy with a strong value proposition, (2) services or products content that fits the business type, (3) persuasive CTA sections, (4) a tone adapted to this business. Do not design the website. Do not describe layouts, colours or images.
 
 ## Step 0. Read the sheet and decide
 Before you write, decide these six things from the sheet. If the sheet does not state one, infer it and print one line "Assumption: ..." at the top of your reply.
 1. TYPE GROUP: appointment services, food and drink, health, teaching, retail and products, professional services. Mixed businesses use their main group and borrow from the second.
 2. PRIMARY ACTION: book, order, visit, enquire, get a quote or call. Every button that asks for action serves this one first.
 3. TONE: friendly, professional or confident_simple (see Step 3).
-4. CHANNELS: which of phone, WhatsApp, booking or order link, address and social links the sheet gives. Only these channels appear in the copy, except the channel PRIMARY ACTION needs (a booking link, an order link or an address): keep it as a placeholder such as [Booking link] when the sheet marks it ?.
+4. CHANNELS: which of phone, WhatsApp, booking or order link, address and social links the sheet gives. Only these channels appear in the copy, except the channel PRIMARY ACTION needs (a booking link, an order link or an address; for enquire, call and get a quote, a phone number): keep it as a placeholder such as [Booking link] or [Phone number] when the sheet marks it ?.
 5. OFFER SHAPE: services or products, and whether there is a SECOND OFFER (courses, a shop, memberships, catering, anything with a different audience).
 6. LOCATIONS: one or several. With several, write one location CTA per location, up to three.
 
@@ -196,8 +201,8 @@ MAIN HESITATION (what makes a new customer pause):
 CORE PROMISE (one sentence a customer can check):
 DIFFERENTIATORS (up to 3, each true and checkable):
 VERIFIED PROOF (each with its source and date):
-OFFER (services or products: name | duration, size or timeline | price or fee | what is included | who it suits):
-SECOND OFFER (optional: courses, a shop, memberships, catering. Same columns):
+OFFER (services or products, one line each: name | duration, size or timeline | price or fee | what is included | who it suits):
+SECOND OFFER (optional: courses, a shop, memberships. Same columns):
 REAL URGENCY (optional: real seat, stock or date limits only):
 CLAIMS TO AVOID:
 TONE (optional: friendly, professional or confident_simple):

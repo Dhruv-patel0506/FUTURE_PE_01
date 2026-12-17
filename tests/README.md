@@ -1,38 +1,45 @@
 # Prompt tests
 
-These tests check that the copy prompt (`prompts/1-copy-prompt.txt`) produces output that is complete, within its limits, and free of invented facts, for businesses of different types.
+These tests check that the copy prompt (`prompts/1-copy-prompt.txt`) produces output that is complete, within its limits, free of invented facts, and faithful to the facts in the input sheet, for businesses of different types.
 
 ## How it was run
 
-1. Two fictional input sheets were used: a cafe (friendly tone, main action "visit", almost no contact details) and a dental clinic (professional tone, main action "book").
-2. The copy prompt was followed step by step for each sheet. The outputs are in `tests/outputs/`.
-3. `tests/check_prompt_output.py` split each output into homepage, services and CTA files and ran the audit script on them. It checks character and word limits, button length, banned phrases, avoided claims, dashes, numbers not in the sheet, and the verify section. It also checks the voice card's sample lines.
+1. Four input sheets were used: a cafe (friendly, "visit"), a dental clinic (professional, "book"), a coaching institute with almost no facts (minimal input, "enquire"), and the real Shvet Salon & Academy sheet (friendly, "book", with a second offer).
+2. The prompt was followed step by step for the cafe, clinic and coaching sheets. The outputs are in `tests/outputs/`. `shvet.md` is the Shvet copy from the optional skills, put into the prompt's output format.
+3. Two scripts check each output:
+   - `check_prompt_output.py` runs the audit: character and word limits, button length, banned phrases, avoided claims, dashes, numbers not in the sheet, the verify section, and the voice card's sample lines.
+   - `check_coverage.py` checks fidelity to the sheet: every service or product name appears exactly as written, phone and hours appear when given, the address appears when given, and the channel the main action needs is a value or a placeholder.
 
 ```bash
 python3 tests/check_prompt_output.py input-sheets/examples-fictional/cafe.txt tests/outputs/cafe.md
-python3 tests/check_prompt_output.py input-sheets/examples-fictional/clinic.txt tests/outputs/clinic.md
+python3 tests/check_coverage.py input-sheets/examples-fictional/cafe.txt tests/outputs/cafe.md
 ```
 
 ## Results
 
-| Sheet | Type | Tone | Main action | First run | After fix |
-|-------|------|------|-------------|-----------|-----------|
+| Sheet | Type | Tone | Main action | Audit | Coverage |
+|-------|------|------|-------------|-------|----------|
 | cafe | food and drink | friendly | visit | PASS | PASS |
-| clinic | health | professional | book | FAIL: intro body was 59 words (needs 60 to 80) | PASS |
+| clinic | health | professional | book | PASS (first run FAIL: intro was 59 words, fixed) | PASS |
+| coaching (minimal) | teaching | confident and simple | enquire | PASS | PASS |
+| shvet (real client) | appointment services plus teaching | friendly | book | PASS | PASS |
 
-What the two outputs show about adapting:
-- The cafe copy has no call, WhatsApp or booking CTA, because the sheet has none of those channels. Its buttons say "Visit".
-- The clinic copy uses "Book" on its buttons, a professional voice, and no outcome promises ("painless" and "guaranteed results" were on its avoid list).
-- Both outputs use placeholders for every unknown (prices, address, hours, proof) and invent no numbers.
+What the outputs show:
+- The cafe copy has no call, WhatsApp or booking CTA, because its sheet has none of those channels. Its buttons say "Visit".
+- The clinic copy uses "Book" on its buttons, a professional voice and no outcome promises.
+- The coaching copy has only the name, place and course names to work with. Every other fact is a placeholder and none is invented.
+- The Shvet copy reproduces all five services, all three academy modules, the phone number and the hours from the sheet.
 
 ## What the tests found, and what changed
 
-1. A word-count miss on the clinic intro. The prompt's self-check now tells the model to count the intro body, every description and every headline before replying.
-2. The prompt did not say what to do when the main action needs a channel the sheet marks `?` (the clinic needs a booking link). Step 0 now says to keep that channel as a placeholder.
+1. A word-count miss on the clinic intro. The self-check now tells the model to count the intro, every description and every headline before replying.
+2. The prompt did not say what to do when the main action needs a channel the sheet marks `?`. Step 0 now says to keep that channel as a placeholder. The coaching test then showed "enquire", "call" and "get a quote" need a phone number, so the rule covers that too.
 3. The output format was loose, so the output could not be checked automatically. Step 7 now fixes the headings and field labels.
+4. The first coverage run reported three failures. All three were bugs in the checker, not in the copy: it demanded a phone placeholder in copy that rightly had no phone channel, it compared hours with and without a comma, and the Shvet voice card used a different label. The checker was fixed.
 
 ## Limits of these tests
 
-- The same author wrote the prompt and produced the outputs, so this shows the format and limits can be met. It is not an independent run in ChatGPT, Gemini or a fresh Claude chat. Run the prompt there and compare.
-- The Shvet Salon & Academy copy came from the optional skills and passes the same audit (`copy-projects/the-shvet-salon-academy/audit-report.txt`). It was not generated by pasting the prompt into a chat.
-- The audit checks what the text says. It cannot check that a claim is true.
+- The same author wrote the prompt and produced the outputs, so this shows the format and limits can be met. It is not an independent run in ChatGPT, Gemini or a fresh Claude chat. Run the prompt there and check the answer with the two scripts.
+- The Shvet copy was not generated by pasting the prompt into a chat.
+- With the minimal coaching sheet the three course descriptions are close to identical. With few facts the copy repeats itself. More facts give better copy.
+- The checks confirm what the copy says, not that it is true.

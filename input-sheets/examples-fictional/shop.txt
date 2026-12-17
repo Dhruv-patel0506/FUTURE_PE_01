@@ -1,0 +1,26 @@
+BUSINESS NAME: Green Thumb Nursery
+BUSINESS TYPE (in your own words): Plant nursery and garden shop
+PRIMARY ACTION: visit
+LOCATION(S): Indore, Madhya Pradesh
+ADDRESS(ES): ?
+PHONE: ?
+WHATSAPP: ?
+BOOKING OR ORDER LINK: ?
+OPENING HOURS: ?
+WEBSITE AND SOCIAL LINKS: ?
+TARGET CUSTOMERS: Home gardeners and apartment dwellers in Indore who want easy plants
+MAIN HESITATION (what makes a new customer pause): Worried the plant will not survive
+CORE PROMISE: Plants sold with a written care card
+DIFFERENTIATORS:
+- Every plant is sold with a written care card
+VERIFIED PROOF: ?
+OFFER (name | size | price | what is included | who it suits):
+- Indoor Plants | ? | ? | plant, care card | apartment dwellers
+- Herb Kits | ? | ? | pot, soil, seeds, care card | beginners who want fresh herbs
+- Garden Tools | ? | ? | ? | home gardeners
+SECOND OFFER: none
+REAL URGENCY: none
+CLAIMS TO AVOID: guaranteed to survive, organic, best nursery in Indore
+TONE: friendly
+LANGUAGE NOTES: none
+SOURCE OF THESE FACTS: FICTIONAL example for testing the prompt
