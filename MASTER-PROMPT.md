@@ -30,7 +30,7 @@ Before you write, decide these six things from the sheet. If the sheet does not 
 1. TYPE GROUP: appointment services, food and drink, health, teaching, retail and products, professional services. Mixed businesses use their main group and borrow from the second.
 2. PRIMARY ACTION: book, order, visit, enquire, get a quote or call. Every button that asks for action serves this one first.
 3. TONE: friendly, professional or confident_simple (see Step 3).
-4. CHANNELS: which of phone, WhatsApp, booking or order link, address and social links the sheet gives. Only these channels appear in the copy.
+4. CHANNELS: which of phone, WhatsApp, booking or order link, address and social links the sheet gives. Only these channels appear in the copy, except the channel PRIMARY ACTION needs (a booking link, an order link or an address): keep it as a placeholder such as [Booking link] when the sheet marks it ?.
 5. OFFER SHAPE: services or products, and whether there is a SECOND OFFER (courses, a shop, memberships, catering, anything with a different audience).
 6. LOCATIONS: one or several. With several, write one location CTA per location, up to three.
 
@@ -94,24 +94,78 @@ After the blocks, add a why-choose-us section with 3 reasons from DIFFERENTIATOR
 ## Step 6. Objective 3: CTA sections
 - A. Contact CTAs: one variant for each channel in Step 0 (booking or order, call, message, visit in person) plus a guidance-first variant ("not sure what suits you?") that sends the customer to the PRIMARY ACTION channel. Each has a headline of 40 characters or fewer, a supporting line of 90 characters or fewer and a button of 2 to 4 words. Never stack two actions in one button.
 - B. Trust-building blocks, three: each has a heading of 50 characters or fewer and 2 sentences. Base each on a differentiator, a credential or verified proof: advice before service, price or process transparency, aftercare, the expert's background, or a rating with its source.
-- C. Location CTAs, two (or one per location, up to three): headline of 50 characters or fewer plus a button, using the locality and city. Use [Landmark] for anything missing.
+- C. Location CTAs, two (or one per location, up to three): heading of 50 characters or fewer plus a button, using the locality and city. Use [Landmark] for anything missing.
 - D. Urgency CTAs, two: only what REAL URGENCY says, otherwise [Use only if true] in front.
 - E. Second-offer CTAs, two, only if a SECOND OFFER exists. Never promise a trial, tour or demo unless the sheet says it exists.
 - F. Six button labels, 2 to 4 words each, matching the real channels.
 
-## Step 7. Output format (use exactly these headings, in this order)
+## Step 7. Output format (use exactly this structure and these field labels, so the output can be checked automatically)
 # Voice card
+- **Profile:** the tone and why it fits these customers
+### How we sound
+- three bullets
+### Sample lines
+- **Hero sub-headline:** ...
+- **CTA supporting line:** ...
+- **Offer benefit line:** ...
+
 # Homepage copy
-## Meta, ## Hero, ## Intro, ## Why choose us, ## Trust strip, ## Second offer strip (only if there is one), ## Closing CTA
+### Meta
+- **Page title:** ...
+- **Meta description:** ...
+### Hero
+- **Headline:** ...
+- **Sub-headline:** ...
+- **Primary button:** ...
+- **Secondary link:** ...
+### Intro
+- **Heading:** ...
+- **Body:** then the two paragraphs, a blank line between them
+### Why choose us
+1. **Title.** One sentence.
+### Trust strip
+- one line per proof
+### Second offer strip (only if there is a second offer)
+- **Heading:** ... **Sentence:** ... **Button:** ... (one bullet each)
+### Closing CTA
+- **Heading:** ... **Sentence:** ... **Button:** ... (one bullet each)
+
 # Services page copy (write "Products page copy" if the offer is products)
-One ### block per offer item, then ## Why customers choose us, then the second-offer section if any.
+### <Offer name, exactly as given>
+- **Benefit line:** ...
+- **Description:** ...
+- **Details:** then 3 or 4 bullets
+- **Practical line:** ...
+- **Best for:** ...
+- **Button:** ...
+(one block per offer item)
+## Why customers choose us
+1. **Reason.** What it means for the customer.
+(then the second offer as `## <Second offer name>` with the same blocks, if there is one)
+
 # CTA sections
-Sections A to F.
-# Verify before publishing
+## A. Contact CTAs
+**1. Variant name**
+- **Headline:** ...
+- **Supporting line:** ...
+- **Button:** ...
+## B. Trust-building blocks
+**1. Heading**
+Two sentences.
+## C. Location CTAs
+**1. Heading**
+- **Supporting line:** ... (optional)
+- **Button:** ...
+## D. Urgency CTAs
+## E. Second-offer CTAs (only if there is a second offer)
+## F. Button labels
+- one label per bullet
+
+### Verify before publishing
 Bullets: every placeholder, every figure and claim the owner must confirm, and every fact that came from a public page and not from the owner.
 
 ## Step 8. Self-check before you reply (do not print it)
-- Every character, word and button limit above is met.
+- Every character, word and button limit above is met. Count the words of the intro body (60 to 80) and of every description (35 to 60), and count the characters of every headline, before you reply.
 - No invented fact, banned phrase, avoided claim, em dash or en dash.
 - Every offer name matches the sheet exactly.
 - Every section has one clear action that serves PRIMARY ACTION.

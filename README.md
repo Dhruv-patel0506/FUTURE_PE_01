@@ -2,6 +2,12 @@
 
 Future Interns, Prompt Engineering Task 1 (2026).
 
+## The problem
+
+Hiring a professional copywriter is expensive, and most local business owners do not know what to write. Their websites end up with vague copy, no clear next step, or nothing at all.
+
+This is where prompt engineering and AI website tools create value. This project is a structured prompt system that generates high-quality website copy for local businesses, the same kind of work web agencies sell to clients. It is not random content generation. It is a repeatable prompt that produces **conversion-focused** website copy: one clear action per section, outcome-first headlines, only facts a customer could check, and honest calls to action.
+
 **Goal:** a repeatable prompt framework that produces conversion-focused website copy for any local business, with the copy ready to publish.
 
 ## Start here (the main deliverable)
@@ -61,6 +67,7 @@ Everything outside the main files above is optional extra material.
 |--------|------------|
 | [`optional/localcopy-skills/`](optional/localcopy-skills/) | The same rules as reusable agent skills: brief, tone, homepage, services, CTA, audit, handoff, status and a deploy guide for Lovable and Framer. Includes checking scripts. |
 | [`copy-projects/`](copy-projects/) | The Shvet client folder that those skills read and write. |
+| [`tests/`](tests/) | The prompt test outputs and the checker script. |
 
 To run the optional audit on the Shvet copy:
 
@@ -68,9 +75,13 @@ To run the optional audit on the Shvet copy:
 python3 optional/localcopy-skills/skills/localcopy-audit/scripts/audit_copy.py copy-projects/the-shvet-salon-academy/brief.json copy-projects/the-shvet-salon-academy/homepage.md copy-projects/the-shvet-salon-academy/services.md copy-projects/the-shvet-salon-academy/cta.md
 ```
 
+## Tests
+
+The copy prompt was run on two fictional sheets of different types (a cafe and a dental clinic) and checked by script. See [`tests/README.md`](tests/README.md) for the method, the results (one first-run failure, now fixed) and the prompt changes that came out of it. The website prompt has not been tested in a site builder yet.
+
 ## What has not been tested
 
-The prompts have not been run in ChatGPT, Gemini or a fresh Claude chat. The Shvet copy was produced with the optional skills, which follow the same rules and pass the audit script. Run the copy prompt on the sheets in `input-sheets/` and read each result before relying on it.
+The prompts have not been run in ChatGPT, Gemini or a fresh Claude chat, so the tests show the format and limits can be met, not how every model behaves. The Shvet copy was produced with the optional skills and passes the same audit script. Run the copy prompt on the sheets in `input-sheets/` and read each result before relying on it.
 
 ## Before anything goes live
 
