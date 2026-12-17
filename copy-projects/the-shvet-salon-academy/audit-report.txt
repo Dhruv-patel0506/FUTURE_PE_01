@@ -1,0 +1,11 @@
+Copy audit for: The Shvet Salon & Academy on 2026-12-17
+
+[PASS] homepage.md: 0 error(s), 0 warning(s)
+
+[PASS] services.md: 0 error(s), 0 warning(s)
+  INFO  8 placeholder(s) to fill: [Add: practical or theory split], [Add: topics covered], [Add: trial session and touch-up details], [Course duration], [Course fee], [Duration], [Starting price], [Who the course suits, such as beginners or working stylists]
+
+[PASS] cta.md: 0 error(s), 0 warning(s)
+  INFO  1 placeholder(s) to fill: [Use only if true]
+
+Result: PASS (0 error(s) in total)

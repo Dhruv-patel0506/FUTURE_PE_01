@@ -1,0 +1,100 @@
+{
+  "updated": "2026-12-17",
+  "business_name": "Hairline Studio",
+  "business_type": "unisex hair salon",
+  "city": "Bangalore",
+  "locality": "Indiranagar",
+  "tone_profile": "friendly",
+  "target_customers": "men and women aged 20 to 45 who live or work near Indiranagar and want a relaxed, reliable salon visit",
+  "core_promise": "Honest advice and a cut or colour that suits your face and your routine",
+  "differentiators": [
+    "Consultation before every colour service, so the shade suits skin tone and hair history",
+    "Staff will say which products were used and recommend home-care products on request",
+    "Prices shown on a price list before any service starts [VERIFY: confirm this is true]"
+  ],
+  "verified_proof": [],
+  "services": [
+    {
+      "name": "Haircut & Styling",
+      "duration": "45 minutes",
+      "price": "[Starting price]",
+      "includes": [
+        "Consultation on face shape and hair type",
+        "Wash, cut and blow-dry",
+        "Quick styling tips for home"
+      ],
+      "suits": "anyone who wants a cut that is easy to maintain"
+    },
+    {
+      "name": "Hair Colour & Highlights",
+      "duration": "90 to 150 minutes",
+      "price": "[Starting price]",
+      "includes": [
+        "Colour consultation",
+        "Patch test on request",
+        "Colour or highlights, with a finishing gloss"
+      ],
+      "suits": "people who want a natural change or to cover greys"
+    },
+    {
+      "name": "Keratin & Smoothing Treatment",
+      "duration": "120 minutes",
+      "price": "[Starting price]",
+      "includes": [
+        "Hair assessment",
+        "Smoothing treatment and blow-dry",
+        "Aftercare advice"
+      ],
+      "suits": "people with frizzy or hard-to-manage hair"
+    },
+    {
+      "name": "Bridal & Party Makeup",
+      "duration": "60 to 90 minutes",
+      "price": "[Starting price]",
+      "includes": [
+        "Trial session on request",
+        "Long-wear base and finish",
+        "Touch-up kit advice"
+      ],
+      "suits": "brides, guests and anyone with a special event"
+    },
+    {
+      "name": "Facials & Skin Clean-up",
+      "duration": "60 minutes",
+      "price": "[Starting price]",
+      "includes": [
+        "Skin consultation",
+        "Cleanse, exfoliate and mask",
+        "Home-care advice"
+      ],
+      "suits": "people who want fresher-looking skin before an event or as a routine"
+    },
+    {
+      "name": "Beard Grooming",
+      "duration": "30 minutes",
+      "price": "[Starting price]",
+      "includes": [
+        "Shape to suit your face",
+        "Hot towel and trim",
+        "Beard oil advice"
+      ],
+      "suits": "men who want a sharp, even beard"
+    }
+  ],
+  "contact": {
+    "phone": "[Phone number]",
+    "whatsapp": "[WhatsApp number]",
+    "address": "[Street name], Indiranagar, Bangalore [Pin code]",
+    "booking_link": "[Booking link]",
+    "hours": "[Opening hours]",
+    "walk_ins": "[Walk-ins welcome or booking only]"
+  },
+  "urgency_facts": [],
+  "avoid_claims": [
+    "lowest prices in the city",
+    "celebrity clients",
+    "best salon in Bangalore",
+    "guaranteed results"
+  ],
+  "_note": "FICTIONAL sample client for the localcopy pack. Replace every value with real facts."
+}

@@ -1,0 +1,12 @@
+Copy audit for: Hairline Studio on 2026-12-17
+
+[PASS] homepage.md: 0 error(s), 0 warning(s)
+  INFO  4 placeholder(s) to fill: [Add verified proof: Google review count and star rating], [Add verified proof: stylist training or qualifications], [Add verified proof: years serving Indiranagar], [Street name]
+
+[PASS] services.md: 0 error(s), 0 warning(s)
+  INFO  1 placeholder(s) to fill: [Starting price]
+
+[PASS] cta.md: 0 error(s), 0 warning(s)
+  INFO  6 placeholder(s) to fill: [Add follow-up contact: how to get help after a visit], [Landmark], [Opening hours], [Phone number], [Street name], [Use only if true]
+
+Result: PASS (0 error(s) in total)

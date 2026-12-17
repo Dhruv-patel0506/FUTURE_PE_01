@@ -1,0 +1,18 @@
+{
+  "name": "localcopy",
+  "version": "1.0.0",
+  "description": "9 skills for writing website copy for local businesses and launching it: client brief, tone, homepage, services page, CTAs, audit, owner handoff, Lovable or Framer deployment and project status. Each skill saves its output to copy-projects/<client>/ so the next one builds on it, and the status skill reads the folder back.",
+  "author": {
+    "name": "[Your brand]"
+  },
+  "license": "LicenseRef-Commercial",
+  "commands": [],
+  "keywords": [
+    "copywriting",
+    "local-business",
+    "website-copy",
+    "homepage",
+    "call-to-action",
+    "agency"
+  ]
+}

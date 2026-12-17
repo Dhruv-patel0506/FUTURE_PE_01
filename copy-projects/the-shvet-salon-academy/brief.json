@@ -1,0 +1,159 @@
+{
+  "updated": "2026-12-17",
+  "business_name": "The Shvet Salon & Academy",
+  "business_type": "unisex salon and hair academy",
+  "city": "Vadodara",
+  "locality": "Nizampura",
+  "tone_profile": "friendly",
+  "owner_name": "Shveta Bhabhor",
+  "target_customers": "Women and men in Vadodara who want expert hair color, styling, makeup or grooming, and people who want to learn hair color and styling professionally",
+  "core_promise": "Hair color, styling, makeup and grooming planned around your hair type, face shape, skin tone and lifestyle, led by a former L'Oréal India Technical Educator",
+  "differentiators": [
+    "Every look is planned around the client's hair type, face shape, skin tone, personality and lifestyle (source: shvetsalon.com)",
+    "Led by Shveta Bhabhor, a former L'Oréal India Technical Educator, with 18+ years of experience (source: shvetsalon.com)",
+    "A professional academy runs alongside the salon, teaching hair color, product selection and styling (source: shvetsalon.com)"
+  ],
+  "verified_proof": [
+    "4.9 star rating from 227 Google reviews (source: Google Maps listing, 2026-11-05)",
+    "18+ years of experience (source: shvetsalon.com, 2026-12-17)",
+    "9+ years as a Technical Educator with L'Oréal India (source: shvetsalon.com, 2026-12-17)",
+    "22K+ students trained (source: shvetsalon.com, 2026-12-17)",
+    "6K+ happy clients (source: shvetsalon.com, 2026-12-17)"
+  ],
+  "services": [
+    {
+      "name": "Hair Coloration Specialist",
+      "duration": "[Duration]",
+      "price": "[Starting price]",
+      "includes": [
+        "Custom color",
+        "Highlights",
+        "Grey coverage",
+        "Shade guidance"
+      ],
+      "suits": "anyone who wants a color that suits their skin tone, from a refresh to grey coverage"
+    },
+    {
+      "name": "Hair Styling",
+      "duration": "[Duration]",
+      "price": "[Starting price]",
+      "includes": [
+        "Blow-dry",
+        "Curls and waves",
+        "Sleek finish",
+        "Party styling"
+      ],
+      "suits": "anyone with a party, event or everyday styling need"
+    },
+    {
+      "name": "Bridal & Occasion Makeup",
+      "duration": "[Duration]",
+      "price": "[Starting price]",
+      "includes": [
+        "Camera-ready makeup",
+        "Camera-ready hair styling",
+        "[Add: trial session and touch-up details]"
+      ],
+      "suits": "brides, wedding guests and anyone with an event"
+    },
+    {
+      "name": "Men's Grooming",
+      "duration": "[Duration]",
+      "price": "[Starting price]",
+      "includes": [
+        "Haircuts",
+        "Beard shaping",
+        "Styling",
+        "Beard color consultation"
+      ],
+      "suits": "men who want a sharp haircut and a shaped beard"
+    },
+    {
+      "name": "Salon Treatments",
+      "duration": "[Duration]",
+      "price": "[Starting price]",
+      "includes": [
+        "Smoothening",
+        "Straightening",
+        "Waxing"
+      ],
+      "suits": "people who want smoother, straighter hair or waxing, with care-focused service"
+    }
+  ],
+  "courses": [
+    {
+      "name": "Hair Color Fundamentals",
+      "duration": "[Course duration]",
+      "fee": "[Course fee]",
+      "includes": [
+        "Hair color fundamentals",
+        "[Add: topics covered]",
+        "[Add: practical or theory split]"
+      ],
+      "suits": "[Who the course suits, such as beginners or working stylists]"
+    },
+    {
+      "name": "Hair Health & Product Selection",
+      "duration": "[Course duration]",
+      "fee": "[Course fee]",
+      "includes": [
+        "Hair health",
+        "Product selection",
+        "[Add: topics covered]"
+      ],
+      "suits": "[Who the course suits, such as beginners or working stylists]"
+    },
+    {
+      "name": "Face Shape, Skin Tone & Styling",
+      "duration": "[Course duration]",
+      "fee": "[Course fee]",
+      "includes": [
+        "Face shape",
+        "Skin tone",
+        "Styling choices",
+        "[Add: topics covered]"
+      ],
+      "suits": "[Who the course suits, such as beginners or working stylists]"
+    }
+  ],
+  "contact": {
+    "phone": "+91 79848 04559",
+    "whatsapp": "[WhatsApp number]",
+    "address": "Siddharth Crest, Bus Stand, 401/402, Nizampura Rd, opp. Nizampura, Natasha Park 2, Ram Wadi, Vadodara, Gujarat 390024",
+    "booking_link": "[Booking link]",
+    "hours": "11 a.m. to 8 p.m., every day",
+    "walk_ins": "[Walk-ins welcome or booking only]",
+    "website": "https://shvetsalon.com/",
+    "instagram": "https://www.instagram.com/theshvetsalon"
+  },
+  "urgency_facts": [],
+  "avoid_claims": [
+    "best in [city]",
+    "lowest prices",
+    "guaranteed results",
+    "damage-free",
+    "permanent",
+    "official L'Oréal partner",
+    "L'Oréal certified",
+    "job guarantee",
+    "placement guarantee"
+  ],
+  "sources": [
+    {
+      "fact": "Name, address, phone, hours, 4.9 rating from 227 reviews",
+      "source": "Google Maps listing, data as of 2026-11-05",
+      "date": "2026-11-05"
+    },
+    {
+      "fact": "Services, academy modules, founder, experience, students trained, clients, CTA wording",
+      "source": "shvetsalon.com homepage, read 2026-12-17",
+      "date": "2026-12-17"
+    },
+    {
+      "fact": "Service 'suits' lines and the course 'suits' placeholders",
+      "source": "written from the service list, not stated by the owner",
+      "date": "2026-12-17"
+    }
+  ],
+  "_note": "Facts come from public pages, not from the owner. Confirm every item with the owner before publishing. Not found publicly: prices, durations, course fees, course duration, certificates, batch size, WhatsApp number, booking link, email. Google reviews are not quoted as testimonials."
+}

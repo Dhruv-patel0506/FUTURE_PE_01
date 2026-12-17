@@ -1,0 +1,27 @@
+BUSINESS NAME: Corner Brew
+BUSINESS TYPE (in your own words): Neighbourhood cafe and bakery
+PRIMARY ACTION: visit
+LOCATION(S): Jayanagar, Bangalore
+ADDRESS(ES): ?
+PHONE: ?
+WHATSAPP: ?
+BOOKING OR ORDER LINK: ?
+OPENING HOURS: ?
+WEBSITE AND SOCIAL LINKS: ?
+TARGET CUSTOMERS: Remote workers and families who live near Jayanagar
+MAIN HESITATION (what makes a new customer pause): Not sure it is a quiet place to work
+CORE PROMISE: A relaxed cafe with fresh bakes and strong filter coffee
+DIFFERENTIATORS:
+- Filter coffee brewed to order
+- Bakes made on site every morning
+VERIFIED PROOF: ?
+OFFER (name | size or timeline | price | included | who it suits):
+- Filter Coffee | ? | ? | brewed to order | coffee drinkers
+- Butter Croissant | ? | ? | baked on site | breakfast and tea-time
+- Work Table Pass | ? | ? | table, Wi-Fi | people who work on a laptop
+SECOND OFFER: none
+REAL URGENCY: none
+CLAIMS TO AVOID: best coffee in Bangalore, organic, fresh daily
+TONE: friendly
+LANGUAGE NOTES: none
+SOURCE OF THESE FACTS: FICTIONAL example for testing the prompt

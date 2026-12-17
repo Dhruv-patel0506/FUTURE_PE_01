@@ -1,0 +1,27 @@
+BUSINESS NAME: Meadow Dental Care
+BUSINESS TYPE (in your own words): Family dental clinic
+PRIMARY ACTION: book
+LOCATION(S): Salt Lake, Kolkata
+ADDRESS(ES): ?
+PHONE: ?
+WHATSAPP: ?
+BOOKING OR ORDER LINK: ?
+OPENING HOURS: ?
+WEBSITE AND SOCIAL LINKS: ?
+TARGET CUSTOMERS: Families and working adults near Salt Lake who want regular dental care
+MAIN HESITATION (what makes a new customer pause): Fear of pain and not knowing the cost
+CORE PROMISE: Clear explanations and a written treatment plan before any procedure
+DIFFERENTIATORS:
+- Treatment plan shared in writing before work starts
+- Separate appointment slots for children
+VERIFIED PROOF: ?
+OFFER (name | size or timeline | price | included | who it suits):
+- Dental Check-up | ? | ? | examination, cleaning advice | anyone due for a routine visit
+- Teeth Cleaning | ? | ? | scaling and polishing | adults with plaque or staining
+- Child Dental Visit | ? | ? | examination in a child-friendly slot | children
+SECOND OFFER: none
+REAL URGENCY: none
+CLAIMS TO AVOID: painless, guaranteed results, best dentist, permanent results
+TONE: professional
+LANGUAGE NOTES: none
+SOURCE OF THESE FACTS: FICTIONAL example for testing the prompt

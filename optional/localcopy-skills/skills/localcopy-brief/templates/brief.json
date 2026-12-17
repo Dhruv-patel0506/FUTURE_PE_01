@@ -1,0 +1,44 @@
+{
+  "updated": "YYYY-MM-DD",
+  "business_name": "[Business name]",
+  "business_type": "[Type of business, e.g. unisex salon]",
+  "city": "[City]",
+  "locality": "[Neighbourhood]",
+  "tone_profile": "friendly",
+  "target_customers": "[Who the best customers are, age range, where they live or work]",
+  "core_promise": "[One sentence: what the customer gets that they can check]",
+  "differentiators": [
+    "[A practice the owner confirms is true and a competitor could not copy word for word]"
+  ],
+  "verified_proof": [],
+  "services": [
+    {
+      "name": "[Service name]",
+      "duration": "[Duration]",
+      "price": "[Starting price]",
+      "includes": [
+        "[Standard step 1]",
+        "[Standard step 2]",
+        "[Standard step 3]"
+      ],
+      "suits": "[Who it is best for]"
+    }
+  ],
+  "courses": [],
+  "contact": {
+    "phone": "[Phone number]",
+    "whatsapp": "[WhatsApp number]",
+    "address": "[Street address]",
+    "booking_link": "[Booking link]",
+    "hours": "[Opening hours]",
+    "walk_ins": "[Walk-ins welcome or booking only]"
+  },
+  "urgency_facts": [],
+  "avoid_claims": [
+    "best in [city]",
+    "lowest prices",
+    "guaranteed results"
+  ],
+  "sources": [],
+  "_note": "Optional fields: 'courses' (for businesses that also teach: name, duration, fee, includes, suits, optional certification and batch_size) and 'sources' (where each verified fact came from, with a date). Delete this note when the brief is filled."
+}
